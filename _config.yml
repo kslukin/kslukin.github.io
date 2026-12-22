@@ -53,8 +53,8 @@ additional_links:
 # about_title: About Me
 about_profile_image: images/created_photo.jpg
 about_content: | # this will include new lines to allow paragraphs
-  Hey, I’m Ksenia! I’m into data – figuring out how things work behind the scenes and finding ways to make them better. I enjoy working with data to solve real-world problems 💡 and constantly challenge myself to try new tools and methods. When I’m not coding, you’ll probably find me thinking about ways to make complicated things easier to understand or diving deep into a new problem to crack it.
-    
+  Hey, I’m Ksenia! I’m a Data Scientist with an M.Sc. in Applied Mathematics from FAU. At Siemens Healthineers, I built forecasting models that improved accuracy by over 40%. I enjoy solving real-world problems with data 💡 and making complicated things easier to understand.
+
   💻 What I Code With: 
   <details>
   <summary class="details-toggle"><strong>▶ Languages & Tools </strong></summary>
