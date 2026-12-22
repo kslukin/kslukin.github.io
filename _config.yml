@@ -70,35 +70,34 @@ about_content: | # this will include new lines to allow paragraphs
 
 
 content:
-    - layout: top-middle
-      title: Time Series Forecasting Benchmark
-      link: github.com/kslukin/ts-forecast-bench
-      link_text: Project Repository
-      additional_links:
-        - title:
-          icon: fab fa-github
-          url: github.com/kslukin/ts-forecast-bench
-      quote: >
-        <span style="color: #1e874b;">"Good forecasts start with fair comparisons."</span>
-      description: |
-        An end-to-end machine learning benchmark comparing modern time series foundation models with classical forecasting approaches. Built in Python, the project focuses on reproducibility, rigorous model evaluation, and practical ML engineering.
+      - layout: top-middle
+        title: Time Series Forecasting Benchmark
+        link: github.com/kslukin/ts-forecast-bench
+        link_text: Project Repository
+        additional_links: 
+          - title: 
+            icon: fab fa-github
+            url: github.com/kslukin/ts-forecast-bench
+        quote: >
+          <span style="color: #1e874b;">"Good forecasts start with fair comparisons."</span>
+        description: | # this will include new lines to allow paragraphs
+          An end-to-end machine learning benchmark comparing modern time series foundation models with classical forecasting approaches. Built in Python, the project focuses on reproducibility, rigorous model evaluation, and practical ML engineering.
+          
+          <details>
+          <summary class="details-toggle"><strong>▶ Project details</strong></summary>
 
-        <details>
-        <summary class="details-toggle"><strong>▶ Project details</strong></summary>
+          <ul>
+            <li>Compared zero-shot foundation models <strong>TimesFM 3.0</strong> and <strong>Chronos-2</strong> against LightGBM and a seasonal-naive baseline</li>
+            <li>Built a reproducible <strong>ML pipeline</strong> using the M5 retail forecasting dataset</li>
+            <li>Implemented leakage-free rolling-origin backtesting across 500 time series and eight evaluation windows</li>
+            <li>Evaluated model performance using <strong>MASE, quantile loss, interval coverage, and bootstrap confidence intervals</strong></li>
+            <li>Containerized foundation model execution with <strong>Docker</strong> and validated core components using pytest</li>
+            <li>Achieved approximately <strong>28% lower MASE</strong> compared with the seasonal-naive baseline in preliminary experiments</li>
+            <li>Currently developing a <strong>LangGraph-based AI agent</strong> for model selection and result interpretation, alongside a Streamlit dashboard</li>
 
-        <ul>
-          <li>Compared zero-shot foundation models <strong>TimesFM 3.0</strong> and <strong>Chronos-2</strong> against LightGBM and a seasonal-naive baseline</li>
-          <li>Built a reproducible <strong>ML pipeline</strong> using the M5 retail forecasting dataset</li>
-          <li>Implemented leakage-free rolling-origin backtesting across 500 time series and eight evaluation windows</li>
-          <li>Evaluated model performance using <strong>MASE, quantile loss, interval coverage, and bootstrap confidence intervals</strong></li>
-          <li>Containerized foundation model execution with <strong>Docker</strong> and validated core components using pytest</li>
-          <li>Achieved approximately <strong>28% lower MASE</strong> compared with the seasonal-naive baseline in preliminary experiments</li>
-          <li>Currently developing a <strong>LangGraph-based AI agent</strong> for model selection and result interpretation, alongside a Streamlit dashboard</li>
-        </ul>
-        </details>
-
-        **Tech stack:** Python, Pandas, LightGBM, PyTorch, TimesFM, Chronos-2, Docker, pytest.
-
+          </ul>
+          </details>
+                  
     
       - layout: top-middle
         title: 💤 Sleep Time Predictor
