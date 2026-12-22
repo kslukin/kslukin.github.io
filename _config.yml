@@ -198,7 +198,7 @@ content:
     content:
       - layout: left
         title: Independent Learning & Freelance Work
-        caption: May 2024 - June 2026 
+        caption: May 2024 - Present
         quote: >
           <span style="color: #1e874b;">"Like in any good model — sometimes you need to pause, recalibrate, and then iterate."</span>
         description:
@@ -265,7 +265,7 @@ content:
           My studies in computational and applied mathematics gave me the chance to refine my skills in data analysis, mathematical modeling, and machine learning. I focused on applying these techniques to real-world problems, with a particular emphasis on image processing and creating innovative solutions driven by data.
 
           📌 Thesis topic:
-          - Hypegraph *p*-Laplace Operators for Image Denoising (M.Sc., 2024) [PDF and Python Code](https://github.com/kslukin/FAU_Master_Thesis)
+          - Hypergraph *p*-Laplace Operators for Image Denoising (M.Sc., 2024) [PDF and Python Code](https://github.com/kslukin/FAU_Master_Thesis)
           
           <details>
           <summary class="details-toggle"><strong>▶ Key courses: </strong></summary>
