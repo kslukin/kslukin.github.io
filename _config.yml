@@ -71,32 +71,32 @@ about_content: | # this will include new lines to allow paragraphs
 
 content:
       - layout: top-middle
-        title: Time Series Forecasting Benchmark
+        title: Time-Series Forecasting <em>Benchmark</em>
         link: github.com/kslukin/ts-forecast-bench
-        link_text: Project Repository
+        link_text: Project Website
         additional_links: 
           - title: 
             icon: fab fa-github
             url: github.com/kslukin/ts-forecast-bench
         quote: >
-          <span style="color: #1e874b;">"Good forecasts start with fair comparisons."</span>
+          <span style="color: #1e874b;">"Let the backtest decide."</span>
         description: | # this will include new lines to allow paragraphs
-          An end-to-end machine learning benchmark comparing modern time series foundation models with classical forecasting approaches. Built in Python, the project focuses on reproducibility, rigorous model evaluation, and practical ML engineering.
-          
+          Can foundation models beat classical machine learning at retail forecasting? This project compares zero-shot *Chronos-2* and *TimesFM 3.0* with LightGBM and a seasonal-naive baseline on the M5 dataset. Work in progress.
+
           <details>
           <summary class="details-toggle"><strong>▶ Project details</strong></summary>
 
           <ul>
-            <li>Compared zero-shot foundation models <strong>TimesFM 3.0</strong> and <strong>Chronos-2</strong> against LightGBM and a seasonal-naive baseline</li>
-            <li>Built a reproducible <strong>ML pipeline</strong> using the M5 retail forecasting dataset</li>
-            <li>Implemented leakage-free rolling-origin backtesting across 500 time series and eight evaluation windows</li>
-            <li>Evaluated model performance using <strong>MASE, quantile loss, interval coverage, and bootstrap confidence intervals</strong></li>
-            <li>Containerized foundation model execution with <strong>Docker</strong> and validated core components using pytest</li>
-            <li>Achieved approximately <strong>28% lower MASE</strong> compared with the seasonal-naive baseline in preliminary experiments</li>
-            <li>Currently developing a <strong>LangGraph-based AI agent</strong> for model selection and result interpretation, alongside a Streamlit dashboard</li>
-
+            <li>Built a <strong>reproducible, leakage-safe</strong> rolling-origin backtest in <strong>Python</strong></li>
+            <li>Evaluated <strong>500 series</strong> across eight 28-day windows</li>
+            <li>Measured point and probabilistic accuracy with <strong>MASE</strong>, quantile loss and interval coverage</li>
+            <li>Added <strong>bootstrap confidence intervals</strong> and segment analysis to check where each model works best</li>
+            <li>Packaged the foundation models in <strong>Docker</strong> and covered the code with <strong>pytest</strong> tests</li>
+            <li>Built a first <strong>LangGraph agent</strong> that selects a model by backtest and explains the choice with templates</li>
+            <li>Next up: a Streamlit demo</li>
           </ul>
           </details>
+          ![Forecast](/images/project_pic_5.png "Forecast comparison"){: .center width="10000" }
                   
     
       - layout: top-middle
