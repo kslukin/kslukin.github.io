@@ -70,9 +70,36 @@ about_content: | # this will include new lines to allow paragraphs
 
 
 content:
-  - title: Projects # Title for the section
-    layout: list # Type of content section (list/text)
-    content:
+  - layout: top-middle
+      title: Time Series Forecasting Benchmark
+      link: github.com/kslukin/ts-forecast-bench
+      link_text: Project Repository
+      additional_links:
+        - title:
+          icon: fab fa-github
+          url: github.com/kslukin/ts-forecast-bench
+      quote: >
+        <span style="color: #1e874b;">"Good forecasts start with fair comparisons."</span>
+      description: |
+        An end-to-end machine learning benchmark comparing modern time series foundation models with classical forecasting approaches. Built in Python, the project focuses on reproducibility, rigorous model evaluation, and practical ML engineering.
+
+        <details>
+        <summary class="details-toggle"><strong>▶ Project details</strong></summary>
+
+        <ul>
+          <li>Compared zero-shot foundation models <strong>TimesFM 3.0</strong> and <strong>Chronos-2</strong> against LightGBM and a seasonal-naive baseline</li>
+          <li>Built a reproducible <strong>ML pipeline</strong> using the M5 retail forecasting dataset</li>
+          <li>Implemented leakage-free rolling-origin backtesting across 500 time series and eight evaluation windows</li>
+          <li>Evaluated model performance using <strong>MASE, quantile loss, interval coverage, and bootstrap confidence intervals</strong></li>
+          <li>Containerized foundation model execution with <strong>Docker</strong> and validated core components using pytest</li>
+          <li>Achieved approximately <strong>28% lower MASE</strong> compared with the seasonal-naive baseline in preliminary experiments</li>
+          <li>Currently developing a <strong>LangGraph-based AI agent</strong> for model selection and result interpretation, alongside a Streamlit dashboard</li>
+        </ul>
+        </details>
+
+        **Tech stack:** Python, Pandas, LightGBM, PyTorch, TimesFM, Chronos-2, Docker, pytest.
+
+    
       - layout: top-middle
         title: 💤 Sleep Time Predictor
         link: github.com/kslukin/sleep-time-predictor
@@ -100,6 +127,7 @@ content:
 
           </ul>
           </details>
+          
       - layout: top-middle
         title: Connect Four AI. Minimax with Alpha-Beta Pruning
         link: github.com/kslukin/toy_projects/tree/main/Connect4_AI
@@ -152,19 +180,7 @@ content:
           </details>
           ![Trees](/images/project_pic_4.png "Trees"){: .center width="10000" }
 
-      - layout: top-middle
-        title: Time-Series
-        link: github.com/kslukin/
-        link_text: Project Website
-        additional_links:
-          - title: 
-            icon: fab fa-github
-            url: github.com/kslukin
-        quote: >
-          In process
-        description: | # this will include new lines to allow paragraphs
-          Soon
-
+  
 
 
   - title: Experience # Title for the section
