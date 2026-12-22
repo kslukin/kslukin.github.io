@@ -60,16 +60,6 @@ about_content: | # this will include new lines to allow paragraphs
   <summary class="details-toggle"><strong>▶ Languages & Tools </strong></summary>
 
   <ul>
-    <li>🐍 Python ★★★★☆ - my everyday toolbox (pandas / NumPy / scikit-learn / XGBoost / TensorFlow / Keras,  and Seaborn / Plotly / Matplotlib, and LangChain / OpenAI / Streamlit / Jupyter) </li>
-    <li>🛢️ SQL ★★★★☆  — for digging through data</li>
-    <li>💬 ABAP ★☆☆☆☆ – just getting started </li>
-    <li>🔥 PySpark ★★★★☆ — when things get really big</li>
-    <li>⚙️ C++ / MATLAB ★★★☆☆ — for the math-heavy stuff</li>
-    <li>🗂️ Git & GitHub ★★★★☆ — because versioning saves lives</li>
-  </ul>
-  </details>
-
-  <ul>
     <li>🐍 <strong>Python:</strong> pandas, NumPy, scikit-learn, XGBoost, LightGBM, TensorFlow, Keras, Plotly, Streamlit</li>
     <li>🤖 <strong>LLM & Agents:</strong> OpenAI API, LangChain, LangGraph</li>
     <li>🔥 <strong>Data:</strong> SQL, PySpark, Databricks</li>
