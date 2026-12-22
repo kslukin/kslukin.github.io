@@ -7,7 +7,7 @@ version: 2
 
 # Personal info
 name: Xenia Lukin
-title: Data Scientiest & Data Analyst
+title: Data Scientist | Machine Learning & Forecasting
 email:  xe.lukin@gmail.com
 website: www.github.com/kslukin
 
@@ -37,6 +37,11 @@ linkedin_username: kslukin
 # - title: another link
 #   icon: font awesome brand icon name (eg. fab fa-twitter) (https://fontawesome.com/icons?d=gallery&m=free)
 #   url: Link url (eg. https://google.com)
+
+additional_links:
+  - title: Download CV
+    icon: fas fa-file-download
+    url: /files/Xenia_Lukin_CV.pdf
 
 # Google Analytics and Tag Manager
 # Using more than one of these may cause issues with reporting
