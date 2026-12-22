@@ -99,7 +99,7 @@ content:
             <li>Next up: a Streamlit demo</li>
           </ul>
           </details>
-          ![Forecast](/images/project_pic_5.png "Forecast comparison"){: .center width="10000" }
+          ![Forecast](/images/project_pic_5.png "Forecasting pipeline"){: .center width="10000" }
                   
     
       - layout: top-middle
