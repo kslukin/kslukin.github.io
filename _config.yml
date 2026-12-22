@@ -105,7 +105,34 @@ content:
           </ul>
           </details>
           <img src="/images/project_pic_5.png" alt="Forecasting pipeline" width="750" style="display: block; margin: 0 auto; max-width: 100%; height: auto;">
-                  
+
+
+      - layout: top-middle
+        title: Hypergraph <em>p</em> - Laplace Operators for Image Denoising
+        link: github.com/kslukin/FAU_Master_Thesis
+        link_text: Project Website
+        additional_links:
+          - title: 
+            icon: fab fa-github
+            url: github.com/kslukin/FAU_Master_Thesis
+        quote: >
+          <span style="color: #1e874b;">"Where math meets pixels."</span>
+        description: | # this will include new lines to allow paragraphs
+          An image denoising approach using *p* -  Laplace operators on unoriented hypergraphs. Built in Python and developed in collaboration with researchers, the project blends theory and experiments to enhance visual data.
+          <details>
+          <summary class="details-toggle"><strong>▶ Project details</strong></summary>
+
+          <ul>
+            <li>Reimagined image denoising using <strong>hypergraphs</strong> instead of pixel grids</li>
+            <li>Built a full pipeline in <strong>Python</strong> — from theory to sharp, clean images</li>
+            <li>Let pixels team up: local neighbors formed <strong>hyperedges</strong> (local), distant ones were matched by <strong>color similarity</strong> (nonlocal)</li>
+            <li>Designed our own <strong><em>p</em>-Laplacian operator</strong> to control smoothing with math precision</li>
+            <li>Played with different hyperedge weights — the image quality responded instantly</li>
+            <li>The result? Cleaner images, preserved edges, and a fun ride through math and code</li>
+          </ul>
+          </details>
+          ![Trees](/images/project_pic_4.png "Trees"){: .center width="10000" }
+
     
       - layout: top-middle
         title: 💤 Sleep Time Predictor
@@ -135,31 +162,6 @@ content:
           </ul>
           </details>
 
-      - layout: top-middle
-        title: Hypergraph <em>p</em> - Laplace Operators for Image Denoising
-        link: github.com/kslukin/FAU_Master_Thesis
-        link_text: Project Website
-        additional_links:
-          - title: 
-            icon: fab fa-github
-            url: github.com/kslukin/FAU_Master_Thesis
-        quote: >
-          <span style="color: #1e874b;">"Where math meets pixels."</span>
-        description: | # this will include new lines to allow paragraphs
-          An image denoising approach using *p* -  Laplace operators on unoriented hypergraphs. Built in Python and developed in collaboration with researchers, the project blends theory and experiments to enhance visual data.
-          <details>
-          <summary class="details-toggle"><strong>▶ Project details</strong></summary>
-
-          <ul>
-            <li>Reimagined image denoising using <strong>hypergraphs</strong> instead of pixel grids</li>
-            <li>Built a full pipeline in <strong>Python</strong> — from theory to sharp, clean images</li>
-            <li>Let pixels team up: local neighbors formed <strong>hyperedges</strong> (local), distant ones were matched by <strong>color similarity</strong> (nonlocal)</li>
-            <li>Designed our own <strong><em>p</em>-Laplacian operator</strong> to control smoothing with math precision</li>
-            <li>Played with different hyperedge weights — the image quality responded instantly</li>
-            <li>The result? Cleaner images, preserved edges, and a fun ride through math and code</li>
-          </ul>
-          </details>
-          ![Trees](/images/project_pic_4.png "Trees"){: .center width="10000" }
 
           
       - layout: top-middle
