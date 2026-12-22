@@ -70,7 +70,7 @@ about_content: | # this will include new lines to allow paragraphs
 
 
 content:
-  - layout: top-middle
+    - layout: top-middle
       title: Time Series Forecasting Benchmark
       link: github.com/kslukin/ts-forecast-bench
       link_text: Project Repository
